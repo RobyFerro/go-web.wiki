@@ -5,8 +5,8 @@ To install and create a new Go-Web Service you’ll need to compile and use Alfr
 
 In order to compile “Alfred” from sources, make sure that:
 
-*     You have a correctly configure Go >= 1.13 environment
-*     $GOPATH is defined and $GOPATH/bin is in $PATH
+* You have a correctly configure Go >= 1.13 environment
+* $GOPATH is defined and $GOPATH/bin is in $PATH
 
 ## Linux and OSX
 
