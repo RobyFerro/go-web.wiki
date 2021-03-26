@@ -13,8 +13,11 @@ In order to compile “Alfred” from sources, make sure that:
 Once you’ve met this conditions, you can run the following commands to compile and install Alfred in /usr/local/bin/alfred
 
 `go get github.com/RobyFerro/go-web`
+
 `cd $GOPATH/src/github.com/RobyFerro/go-web`
+
 `sudo make build`
+
 `sudo make install`
 
 Then you can type alfred -h to see all available commands.
