@@ -1,0 +1,46 @@
+.. _alfred-reference:
+
+Alfred
+######
+
+Alfred is the command-line interface included with Go-Web. It provides a number of helpful commands that can assist you while you build your application.
+You can compile `Alfred` by running `sudo make build` in your project root.
+
+Usage:    `./alfred --help`
+
+.. list-table:: Database commands
+    :widths: 50 50
+    :header-rows: 1
+
+    * - Commands
+      - Descriptions
+    * - database:seed
+      - Executes database seeder
+    * - model:create <model_name>
+      - Creates new Go-Web model*
+    * - migration:create <migration_name>
+      - Creates new Go-Web SQL migration*
+    * - migration:up
+      - Executes migrations*
+    * - migration:rollback <steps>
+      - Executes migrations rollback*
+
+
+.. list-table:: Generic commands
+    :widths: 50 50
+    :header-rows: 1
+
+    * - Commands
+      - Descriptions
+    * - show:commands
+      - Shows help menu
+    * - controller:create <controller name>
+      - Creates new Go-Web controller*
+    * - cmd:create <command_name>
+      - Creates new Go-Web command*
+    * - middleware:create <middleware_name>
+      - Creates new Go-Web SQL middleware*
+    * - job:create <job_name>
+      - Creates new Go-Web async job*
+    * - generate:key
+      - Generate new application key*
