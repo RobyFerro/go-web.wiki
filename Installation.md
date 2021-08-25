@@ -22,11 +22,11 @@ Compile and run
 
 If you'd like to run Go-web in order to try your new implementation you can run the following command:
 
-`go run .`
+`make run`
 
 To compile the entire project you just need to run:
 
-`make gwf-build`
+`make build`
 
 Then to start you can simply run of your Go-Web commands:
 
