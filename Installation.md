@@ -6,7 +6,7 @@ You can download and install Go-Web by following these steps:
 2. Extract the content in you project root
 3. Rename the `config.yaml.example` file in the project root by removing the `.example` suffix
 4. Download all dependencies by executing `go mod download` in project root
-5. Build CLI utility with `make build`
+5. Build CLI utility with `make build-cli`
 6. Execute `./alfred show:commands` to see all available commands
 6. Execute `go run .` to runs the http server
 
