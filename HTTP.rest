@@ -77,7 +77,7 @@ When creating a controller, Go-Web will add to it the function Main, which could
 as shown in listing 4; controllers can be extended by adding new public functions.
 
 ```
-
+    // Sample controller
     package controller
 
     import (
