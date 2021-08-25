@@ -30,7 +30,7 @@ view from a controller, as reported in following example:
 ```
 func (c *ViewController) Main() {
         helper.View("index.html", c.Response, nil)
-    }
+}
 ```
 
 Helper function View accepts three parameters:
