@@ -1,5 +1,3 @@
-HTTP
-####
 Go-Web encapsulate `Gorilla Mux <https://github.com/gorilla/mux>`_ to handles every HTTP requests. A `routing.yml` contains
 the definitions of every route.
 
