@@ -6,7 +6,7 @@ Alfred
 Alfred is the command-line interface included with Go-Web. It provides a number of helpful commands that can assist you while you build your application.
 You can compile `Alfred` by running `sudo make build` in your project root.
 
-Usage:    `./alfred --help`
+Usage:    `./alfred show:commands`
 
 .. list-table:: Database commands
     :widths: 50 50
