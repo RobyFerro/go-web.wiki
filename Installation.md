@@ -17,6 +17,22 @@ Go-Web provides a docker-compose.yml file that allows developers to easily set u
 
 _The docker-compose.yml defines several services, i.e. it is configured for providing instances of MySQL, Redis, MongoDB and ElasticSearch; if needed, instances of other services may be added by modifying the docker-compose.yml file._
 
+Compile and run
+---------------------
+
+If you'd like to run Go-web in order to try your new implementation you can run the following command:
+
+`go run .`
+
+To compile the entire project you just need to run:
+
+`make gwf-build`
+
+Then to start you can simply run of your Go-Web commands:
+
+`./goweb`
+
+The server will start listening on port defined in file config.yml.
 
 
 
