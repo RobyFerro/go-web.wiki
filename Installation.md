@@ -1,0 +1,21 @@
+
+Standard installation
+---------------------
+You can download and install Go-Web by following these steps:
+1. Download Go-Web release from [GitHub](https://github.com/RobyFerro/go-web/releases)
+2. Extract the content in you project root
+3. Rename the `config.yaml.example` file in the project root by removing the `.example` suffix
+4. Download all dependencies by executing `go mod download` in project root
+5. Build CLI utility with `make build`
+6. Execute `./alfred show:commands` to see all available commands
+
+Docker
+---------------------
+Go-Web provides a docker-compose.yml file that allows developers to easily set up a new development environment: this requires both Docker and Docker-compose installed on the development system.
+
+.. note::
+    The docker-compose.yml defines several services, i.e. it is configured for providing instances of MySQL, Redis, MongoDB and ElasticSearch; if needed, instances of other services may be added by modifying the docker-compose.yml file.
+
+
+
+
