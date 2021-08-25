@@ -1,6 +1,3 @@
-Database
-========
-
 Models
 ------
 In MVC frameworks models are responsible of the database interaction logic. Go-Web take advantage of GORM library to provide them.
@@ -31,25 +28,24 @@ Go-Web uses *https://github.com/brianvoe/gofakeit* as faker library.
 See the below example:
 
 ```
+// Execute model seeding
+func (User) Seed(db *gorm.DB) {
+    for i := 0; i < 10; i++ {
+        password := gofakeit.Password(true, true, true, true, false, 32)
+	encryptedPassword, _ := bcrypt.GenerateFromPassword([]byte(password), 14)
 
-    // Execute model seeding
-    func (User) Seed(db *gorm.DB) {
-	    for i := 0; i < 10; i++ {
-		    password := gofakeit.Password(true, true, true, true, false, 32)
-		    encryptedPassword, _ := bcrypt.GenerateFromPassword([]byte(password), 14)
+	user := User{
+	    Name:     gofakeit.FirstName(),
+	    Surname:  gofakeit.LastName(),
+            Username: gofakeit.Username(),
+	    Password: string(encryptedPassword),
+        }
 
-		    user := User{
-			    Name:     gofakeit.FirstName(),
-			    Surname:  gofakeit.LastName(),
-			    Username: gofakeit.Username(),
-			    Password: string(encryptedPassword),
-		    }
-
-		    if err := db.Create(&user).Error; err != nil {
-			    exception.ProcessError(err)
-		    }
-	    }
+	if err := db.Create(&user).Error; err != nil {
+		exception.ProcessError(err)
+	}
     }
+}
 ```
 
 Seeder may be executed by running the following command:
