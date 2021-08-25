@@ -49,7 +49,7 @@ For instance, the controller named “SampleController” can be created by runn
 
 .. code-block:: bash
 
-    alfred -mC sample_controller
+    ./alfred controller:create sample
 
 
 Go-Web will create the the .go file containing controller named “SampleController” in folder:
@@ -129,11 +129,11 @@ Middleware
 ----------
 Like controllers, a middleware can be created with command:
 
-.. highlights:: ./goweb middleware:create <middleware name>
+.. highlights:: ./alfred middleware:create <middleware name>
 
 For instance, middleware named “Passthrough” can be created by running command:
 
-.. highlights:: ./goweb middleware:create passthrough
+.. highlights:: ./alfred middleware:create passthrough
 
 After executing the command, the newly created middleware will be available in folder:
 
