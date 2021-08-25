@@ -8,7 +8,7 @@ You can download and install Go-Web by following these steps:
 4. Download all dependencies by executing `go mod download` in project root
 5. Build CLI utility with `make build-cli`
 6. Execute `./alfred show:commands` to see all available commands
-6. Execute `go run .` to runs the http server
+6. Execute `make run` to runs the http server
 
 Docker
 ---------------------
