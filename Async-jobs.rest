@@ -15,7 +15,9 @@ data := job.MailStruct {
     To: []string { "test@test.com", "test@test1.com" },
 }
 
-payload, _ := json.Marshal(data) j := job.Job {
+payload, _ := json.Marshal(data) 
+
+j := job.Job {
     Name: "Send email"
     MethodName: "Mail"
     Params: job.Param { Name: "message", Payload: string(payload), Type: "int" },
