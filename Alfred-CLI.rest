@@ -1,10 +1,5 @@
-.. _alfred-reference:
-
-Alfred
-######
-
 Alfred is the command-line interface included with Go-Web. It provides a number of helpful commands that can assist you while you build your application.
-You can compile `Alfred` by running `sudo make build` in your project root.
+You can compile `Alfred` by running ```sudo make build-cli``` in your project root.
 
 Usage:    `./alfred show:commands`
 
@@ -44,3 +39,57 @@ Usage:    `./alfred show:commands`
       - Creates new Go-Web async job*
     * - generate:key
       - Generate new application key*
+
+Create custom commands
+######################
+You can create custom Alfred command by launching `./alfred cmd:create <command name>`. This will create a new .go file in `app/console` folder that contains some boilerplate code.
+
+```
+$> ./alfred cmd:create batman
+```
+
+Creates the following output:
+```
+package console
+
+type Batman struct {
+	Signature   string
+	Description string
+	Args        string
+}
+
+// Command registration
+func (c *Batman) Register() {
+	c.Signature = "command:signature"               // Change command signature
+	c.Description = "Execute database seeder"       // Change command description
+}
+
+// Command business logic
+func (c *Batman) Run() {
+	// Insert command logic
+}
+```
+
+As you can see CLI commands contains two main methods:
+    * Register: used by the `show:commands` command to expose signature and description
+    * Run: contains the main logic of you custom command.
+
+The last thing that we need to do is register our custom command into Go-Web register.
+Open the `register/register.go` file and append a pointer to the new command in the `register.CommandRegister` interface:
+
+```
+// Other register interfaces...
+
+// Commands configuration represent all Go-Web application conf
+// Every command needs to be registered in the following list
+Commands = register.CommandRegister{
+	List: map[string]interface{}{
+		"queue:failed": &console.QueueFailed{},
+		"queue:run":    &console.QueueRun{},
+		"batman:hi":    &console.Batman{},    // Our new command 
+		// Here is where you've to register your custom commands
+	},
+}
+```
+
+Great! Now we can rebuild Alfred and test our new command.
