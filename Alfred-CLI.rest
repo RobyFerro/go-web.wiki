@@ -1,3 +1,5 @@
+Overview
+--------
 Alfred is the command-line interface included with Go-Web. It provides a number of helpful commands that can assist you while you build your application.
 You can compile `Alfred` by running ```sudo make build-cli``` in your project root.
 
@@ -41,7 +43,7 @@ Usage:    `./alfred show:commands`
       - Generate new application key*
 
 Create custom commands
-######################
+----------------------
 You can create custom Alfred command by launching `./alfred cmd:create <command name>`. This will create a new .go file in `app/console` folder that contains some boilerplate code.
 
 ```
