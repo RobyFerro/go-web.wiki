@@ -126,19 +126,62 @@ Because the service container is used to “resolve” all controllers in Go-Web
 
 Middleware
 ----------
+Middleware provide a convenient mechanism for inspecting and filtering HTTP requests entering your application.
 Like controllers, a middleware can be created with command:
 
 .. highlights:: ./alfred middleware:create <middleware name>
 
-For instance, middleware named “Passthrough” can be created by running command:
+For instance, middleware named “batman” can be created by running command:
 
-.. highlights:: ./alfred middleware:create passthrough
+.. highlights:: ./alfred middleware:create batman
 
 After executing the command, the newly created middleware will be available in folder:
 
 .. highlights:: <go-web>/app/http/middleware
 
-| As described previously, middlewares can be used for pre/post processing requests.
+```
+package middleware
+
+import (
+	"net/http"
+)
+
+type BatmanMiddleware struct {
+    Name        string
+    Description string
+}
+
+// Handle description
+func (BatmanMiddleware) Handle(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		// Do stuff here
+	})
+}
+```
+
+To enable our new middleware we need to register it in the Go-Web register (register/register.go).
+```
+Middleware = register.MiddlewareRegister{
+	List: []interface{}{
+		// ... Other middlewares
+		&middleware.BatmanMiddleware{
+			Name:        "Batman",
+			Description: "Protect Gotam City",
+		},
+	},
+}
+```
+As described previously, middlewares can be used for pre/post processing requests. You can enable specific middleware over routes by adding it's name in middleware field located in the routing.yml file.
+```
+login:
+    path: "/login"
+    action: "AuthController@JWTAuthentication"
+    method: "POST"
+    description: "Perform login"
+    middleware:
+      - Logging
+      - Batman
+```
 
 .. note::
     Check `Gorilla Mux Middleware <https://github.com/gorilla/mux#middleware>`_ definition to more info about middlewares.
