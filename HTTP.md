@@ -219,8 +219,7 @@ login:
       - Batman
 ```
 
-.. note::
-    Check [Gorilla Mux middleware](https://github.com/gorilla/mux#middleware) definition to more info about middlewares.
+**_Check [Gorilla Mux middleware](https://github.com/gorilla/mux#middleware) definition to more info about middlewares._**
 
 
 
