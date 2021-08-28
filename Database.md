@@ -1,6 +1,6 @@
 Models
 ------
-In MVC frameworks models are responsible of the database interaction logic. Go-Web take advantage of GORM library to provide them.
+In MVC frameworks models are responsible of the database interaction logic. Go-Web take advantage of [GORM](https://gorm.io/) library to provide them (see [GORM documentation](https://gorm.io/docs/models.html) for more information about models).
 
 To create a new model you can use its specific CLI command:
 
