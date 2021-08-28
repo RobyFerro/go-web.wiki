@@ -1,5 +1,5 @@
 ## Routing
-Go-Web encapsulate `Gorilla Mux <https://github.com/gorilla/mux>`_ to handles every HTTP requests. A `routing.yml` contains
+Go-Web encapsulate [Gorilla Mux](https://github.com/gorilla/mux) to handles every HTTP requests. A `routing.yml` contains
 the definitions of every route. Updating routes is simple and requires little changes to routing.yml file, which is located in the root folder of the project. The definition of a route is, in fact, straightforward and routes can be organized in groups.
 
 A route is defined by:
