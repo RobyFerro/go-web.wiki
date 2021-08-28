@@ -6,10 +6,9 @@ To create a new model you can use its specific CLI command:
 
 `./alfred model:create <model_name>`
 
-Models are located in: *<go-web>/database/model*
+Models are located in: `_<go-web>/database/model_`
 
-.. warning::
-    After manually creating a model, developers may need to register it: to do so, the controller needs to be added to Models list defined in *register/register.go*
+After manually creating a model, developers may need to register it: to do so, the controller needs to be added to Models list defined in *register/register.go*
 
 Migration
 ---------
