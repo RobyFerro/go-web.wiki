@@ -23,7 +23,7 @@ Developer can find its newly created migration files in <go-web>/database/migrat
 Seeding
 -------
 By implementing "Seed" method you'te able to seed your table with a "fake" data.
-Go-Web uses *https://github.com/brianvoe/gofakeit* as faker library.
+Go-Web uses *[GoFakeIt](https://github.com/brianvoe/gofakeit)* as faker library.
 
 See the below example:
 
