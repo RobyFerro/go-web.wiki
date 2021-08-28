@@ -220,7 +220,7 @@ login:
 ```
 
 .. note::
-    Check `Gorilla Mux Middleware <https://github.com/gorilla/mux#middleware>`_ definition to more info about middlewares.
+    Check [Gorilla Mux middleware](https://github.com/gorilla/mux#middleware) definition to more info about middlewares.
 
 
 
