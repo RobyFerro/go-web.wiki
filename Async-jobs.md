@@ -1,8 +1,7 @@
 Go-web allows developers to create and schedule asynchronous jobs that will be dispatched in a queue.
-
 Like controllers, models and other entities, a job can be created with the CLI by running command:
 
-.. highlights:: ./alfred job:create <job name>
+`./alfred job:create <job name>`
 
 Go-Web uses Redis to manage queues and developers can handle jobs with functions Schedule and Execute.
 The following listing illustrates an example of a Go-Web job:
@@ -27,8 +26,7 @@ j.Schedule("default", c.Redis)
 
 Once scheduled, a job can be run with CLI command:
 
-.. highlights:: ./goweb queue:run <queue name>
+`./goweb queue:run <queue name>`
 
 The default queue can be run with command:
-
-.. highlights:: ./goweb queue:run default
+`./goweb queue:run default`
