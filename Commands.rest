@@ -77,11 +77,9 @@ As you can see CLI commands contains two main methods:
     * Run: contains the main logic of you custom command.
 
 The last thing that we need to do is register our custom command into Go-Web register.
-Open the `console/kernelgo` file and append a pointer to the new command in the `Command` interface:
+Open the `console/kernel.go` file and append a pointer to the new command in the `Command` interface:
 
 ```
-// Other register interfaces...
-
 // Commands configuration represent all Go-Web application conf
 // Every command needs to be registered in the following list
 var (
@@ -92,5 +90,9 @@ var (
 	}
 )
 ```
+
+Dependency Injection
+--------------------
+// Todo
 
 Great! Now we can rebuild Alfred and test our new command.
