@@ -4,7 +4,7 @@ Standard installation
 You can download and install Go-Web by following these steps:
 1. Download Go-Web release from [GitHub](https://github.com/RobyFerro/go-web/releases)
 2. Extract the content in you project root
-3. Rename the `config.yaml.example` file in the project root by removing the `.example` suffix
+3. Customize the server interface in `config/server.go` (optional)
 4. Download all dependencies by executing `go mod download` in project root
 5. Build CLI utility with `make build-cli`
 6. Execute `./alfred show:commands` to see all available commands
